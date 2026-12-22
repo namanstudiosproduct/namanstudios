@@ -2,144 +2,637 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Naman Studios — premium AI prompt books and creative resources for creators.">
-<meta name="theme-color" content="#08050d">
-<title>Naman Studios | Premium Digital Products</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09090f">
+<meta name="description" content="Naman Studios Premium Digital Products">
+<title>Naman Studios | Premium Digital Store</title>
+
 <style>
-:root{--bg:#07050b;--panel:#110b19;--purple:#941cff;--pink:#d45cff;--muted:#c5b9d2;--line:#6d2a9b;--gold:#e7bd63}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 15%,#31085a 0,transparent 38%),radial-gradient(ellipse at 10% 50%,#1c0730 0,transparent 35%),var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1180px,94%);margin:auto}
-header{position:sticky;top:0;z-index:20;background:#08050bf2;backdrop-filter:blur(14px);border-bottom:1px solid #68218c;box-shadow:0 5px 22px #9700ff22}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px;font-size:25px;font-weight:900;white-space:nowrap}.brandmark{width:42px;height:42px;border:3px solid #a72bff;border-radius:50%;display:grid;place-items:center;color:#e2c5ff;font-weight:900;transform:rotate(-18deg);box-shadow:0 0 18px #a020ff}.brand span{color:#bb35ff}.navlinks{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:700}.navlinks a{padding:12px 15px;border-radius:13px}.navlinks a:hover,.navlinks a:first-child{background:linear-gradient(100deg,#7410c7,#a000ff);box-shadow:0 0 18px #9700ff66}.cartbtn,.primary,.secondary,.smallbtn{touch-action:manipulation;border:0;border-radius:13px;padding:12px 17px;font-weight:800;cursor:pointer;color:#fff}.cartbtn,.secondary{background:#160d20;border:1px solid #9639c7}.primary,.smallbtn{background:linear-gradient(100deg,#7410c7,#bb16ff);box-shadow:0 0 20px #9700ff55}.hero{min-height:500px;padding:48px 0 35px;display:grid;grid-template-columns:1fr 1.05fr;gap:18px;align-items:center;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;inset:auto 0 0;height:2px;background:linear-gradient(90deg,transparent,#a500ff,#e0aaff,transparent)}.eyebrow{display:inline-block;color:#e5b8ff;border:1px solid #a72de2;border-radius:30px;padding:10px 16px;font-weight:800;font-size:14px;box-shadow:0 0 14px #9c20ff44}.hero h1{font-size:clamp(42px,6vw,68px);line-height:1.02;margin:22px 0 12px;font-weight:950;letter-spacing:-2px}.gradient{color:#b12cff;text-shadow:0 0 22px #a000ff55}.hero p{font-size:20px;line-height:1.4;color:#f0e8f7;max-width:490px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}.hero-note{color:#d9a8ff;letter-spacing:2px;font-size:12px;font-weight:800}.hero-art{height:420px;display:flex;align-items:center;justify-content:center;position:relative}.hero-art:before{content:"";position:absolute;width:85%;height:85%;border-radius:50%;background:#7900d9;filter:blur(95px);opacity:.35}.hero-art img{position:relative;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 28px #a300ff77)}.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 auto 32px}.trust div{padding:15px 10px;text-align:center;background:linear-gradient(145deg,#171020,#0c0911);border:1px solid #542278;border-radius:15px;color:#e6d8ef;font-size:13px}.trust b{display:block;color:#fff;font-size:15px;margin-bottom:5px}.section{padding:32px 0 45px}.sectionhead{text-align:center;margin-bottom:25px}.sectionhead h2{font-size:32px;margin:8px 0}.sectionhead p{color:var(--muted);margin:0}.products{display:grid;grid-template-columns:repeat(2,minmax(280px,1fr));justify-content:center;gap:18px}.product{position:relative;display:grid;grid-template-columns:44% 56%;min-height:245px;overflow:hidden;border:1px solid #8a39b8;border-radius:20px;background:linear-gradient(130deg,#1a1024,#08070d);box-shadow:0 0 20px #9700ff22}.product:before{content:"";position:absolute;inset:0;border:1px solid #ffffff0d;border-radius:20px;pointer-events:none}.bookart{min-height:245px;padding:16px;display:grid;place-items:center;background:radial-gradient(circle,#552080,#13091f 72%)}.bookcover{display:none}.sheru-art{width:100%;height:220px;border-radius:15px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;background:radial-gradient(circle at 50% 35%,#ffb52e 0,#e84b9a 24%,#6020b5 57%,#111020 100%);box-shadow:inset 0 0 25px #fff3,0 0 22px #a42bff66;border:1px solid #ffcf72}.sheru-art .lion{font-size:55px;filter:drop-shadow(0 5px 8px #16051e)}.sheru-art strong{font-size:17px;line-height:1.15;color:#fff;text-shadow:0 2px 8px #16051e}.sheru-art small{font-size:9px;color:#fff2d5;margin-top:8px;font-weight:800;letter-spacing:1px}.book-photo{display:block;width:min(100%,220px);height:225px;object-fit:contain;filter:drop-shadow(0 0 22px #9b25ff77)}.bookcover .mini-logo{font-size:12px;color:#d7b5ff;font-weight:900}.bookcover strong{font-size:19px;line-height:1.05}.bookcover strong span{color:#ba42ff}.bookcover small{font-size:9px;color:#e5d6ee}.bookcover .ai{font-size:40px;filter:drop-shadow(0 0 10px #a500ff)}.sheru-cover{position:relative;width:min(100%,220px);height:225px;padding:17px 13px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;overflow:hidden;border-radius:8px 14px 14px 8px;border:1px solid #e8bd68;background:radial-gradient(circle at 50% 32%,#9b43e7 0,#40126e 43%,#10091c 100%);box-shadow:inset 5px 0 0 #ffffff18,inset -5px 0 12px #0008,0 10px 24px #0009,0 0 22px #9b25ff66}.sheru-cover:before{content:"";position:absolute;inset:7px;border:1px solid #f5d58a88;border-radius:5px;pointer-events:none}.sheru-cover .cover-brand{font-size:9px;letter-spacing:2px;color:#f4d99b;font-weight:900}.sheru-cover .cover-lion{font-size:54px;line-height:1;filter:drop-shadow(0 5px 8px #0009)}.sheru-cover strong{font-size:19px;line-height:1.02;letter-spacing:.5px;text-shadow:0 2px 8px #000}.sheru-cover strong span{color:#ffd77d}.sheru-cover small{font-size:8px;line-height:1.35;color:#f4e6ff;letter-spacing:1px;font-weight:800}.feedback-section{margin:32px auto;padding:30px 20px;background:radial-gradient(circle at 15% 10%,#3b1456,#171020 48%,#0b0811);border:1px solid #7936a5;border-radius:22px;text-align:center;box-shadow:0 0 25px #9700ff22}.feedback-section h2{font-size:30px;margin:10px 0;color:#f1dcff}.feedback-section>p{max-width:650px;margin:0 auto;color:#c9bfd3;line-height:1.6}.feedback-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}.feedback-card{padding:18px 14px;border:1px solid #633080;border-radius:16px;background:#0b0811aa}.feedback-card .symbol{font-size:25px;color:#e7bd63}.feedback-card b{display:block;margin:8px 0;color:#fff}.feedback-card span{font-size:12px;color:#c9bfd3;line-height:1.5}.feedback-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.feedback-actions a{display:inline-block;padding:12px 18px;border-radius:12px;font-weight:800;background:linear-gradient(100deg,#7020c0,#a72be9)}.feedback-actions a:last-child{background:#087eb8}
-.pbody{padding:24px 18px;display:flex;flex-direction:column;justify-content:center}.featured-label{display:inline-block;align-self:flex-start;background:linear-gradient(100deg,#f5d98d,#b67a24);color:#251606;padding:6px 10px;border-radius:20px;font-size:10px;font-weight:900;margin-bottom:10px}.tag{color:#d7a6ff;font-size:11px;letter-spacing:1.5px;font-weight:900}.pbody h3{font-size:21px;line-height:1.2;margin:9px 0}.pbody p{font-size:13px;line-height:1.5;color:#c6b9d0;margin:0}.pricebar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:17px;padding-top:13px;border-top:1px solid #49205e}.price{font-size:27px;font-weight:950;color:#d75aff}.smallbtn{touch-action:manipulation;position:relative;z-index:2;pointer-events:auto;font-size:12px;padding:11px 12px;white-space:nowrap}.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:22px 0 18px;padding:18px;background:linear-gradient(100deg,#170d23,#0b0910);border:1px solid #542278;border-radius:18px;text-align:center}.benefits div{font-size:13px;font-weight:700;border-right:1px solid #70319a}.benefits div:last-child{border:0}.benefits b{display:block;color:#bd4aff;font-size:24px;margin-bottom:5px}.preview{margin:32px auto;padding:26px 16px;background:linear-gradient(145deg,#171020,#0b0811);border:1px solid #612b85;border-radius:20px;text-align:center}.preview h2{color:#e0b7ff}.preview p{color:var(--muted)}#book-area{width:100%;max-width:480px;margin:20px auto;min-height:380px}#flipbook{margin:auto}.flip-page{background:white;overflow:hidden}.flip-page canvas{width:100%;height:100%;object-fit:contain}.flip-controls{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.flip-controls button{background:#51217b;color:white;border:1px solid #a15bd0;padding:11px 17px;border-radius:10px}.banner{margin:20px 0 35px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:18px;background:linear-gradient(110deg,#351052,#110b19,#260d3c);border:1px solid #8437b5;border-radius:20px;box-shadow:0 0 22px #9700ff22}.banner h2{margin:0 0 8px}.banner p{margin:0;color:#c9bfd3;line-height:1.5}.support{margin:25px auto 20px;padding:22px;background:linear-gradient(100deg,#180d24,#0b0811);border:1px solid #a02de0;border-radius:20px;box-shadow:0 0 24px #9700ff44;display:grid;grid-template-columns:1fr auto;align-items:center;gap:18px}.support h2{margin:0 0 6px}.support p{margin:0;color:#c9bfd3;font-size:13px}.supportlinks{display:flex;gap:10px;flex-wrap:wrap}.supportlinks a{padding:13px 15px;border-radius:12px;font-size:12px;font-weight:800;background:linear-gradient(100deg,#7020c0,#a72be9)}.supportlinks a:nth-child(2){background:#087eb8}.supportlinks a:nth-child(3){background:linear-gradient(100deg,#f58529,#dd2a7b,#8134af)}footer{border-top:1px solid #61247f;padding:22px 0 15px;color:#c9bfd3;font-size:12px}.foot{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.footbrand{font-size:20px;font-weight:900;color:white}.footbrand span{color:#ba36ff}.footlinks{display:flex;gap:14px;flex-wrap:wrap}.copyright{display:flex;justify-content:space-between;gap:10px;margin-top:18px;color:#aaa0b4;flex-wrap:wrap}
-.overlay{position:fixed;inset:0;background:#000b;z-index:40;display:none;justify-content:flex-end}.overlay.show{display:flex}.drawer{width:min(430px,100%);height:100%;background:#100b17;border-left:1px solid #7834a2;padding:22px;overflow:auto}.drawerhead{display:flex;justify-content:space-between;align-items:center}.close{background:none;border:0;color:white;font-size:28px;cursor:pointer}.cartitem{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #432052;padding:15px 0}.muted{color:#b9adc5}.total{display:flex;justify-content:space-between;font-size:20px;font-weight:900;margin:22px 0}.checkout{width:100%}.modal{position:fixed;inset:0;background:#000d;z-index:50;display:none;place-items:center;padding:12px}.modal.show{display:grid}.modalbox{width:min(480px,100%);max-height:95dvh;overflow:auto;background:#151020;border:1px solid #9a43ce;border-radius:20px;padding:22px;box-shadow:0 0 35px #8c20c955}.modalbox h2{margin:0 0 10px}.modalbox input{width:100%;padding:13px;margin:6px 0 10px;border-radius:10px;border:1px solid #56316c;background:#0b0810;color:white}.qrwrap{margin:16px auto 10px;padding:0;width:220px;max-width:100%;background:transparent;border-radius:0}.qrwrap img{display:block;width:100%;height:auto;background:transparent}.scanlabel{font-weight:950;letter-spacing:3px;color:#e6c6ff;font-size:17px;margin:12px 0}.payamount{font-size:26px;color:#d45cff;font-weight:950}.notice{font-size:12px;color:#bfb2cb;line-height:1.5}.modal-actions{display:grid;gap:9px}.modal-actions button,.modal-actions a{display:block;text-align:center;width:100%;padding:13px;border:0;border-radius:11px;color:white;font-weight:800;cursor:pointer;background:linear-gradient(100deg,#7020c0,#a72be9)}.modal-actions a.telegram{background:#087eb8}.modal-actions a.upi{background:linear-gradient(100deg,#4d1684,#9822d9)}
-@media(max-width:800px){.products{grid-template-columns:minmax(0,1fr)}.navlinks{gap:2px}.navlinks a{padding:10px 8px;font-size:12px}.hero{grid-template-columns:1fr;text-align:center;padding:35px 0 25px;gap:0}.hero p{margin:12px auto}.actions{justify-content:center}.hero-art{height:310px}.trust{grid-template-columns:repeat(2,1fr)}.feedback-grid{grid-template-columns:1fr}.support{grid-template-columns:1fr;text-align:center}.supportlinks{justify-content:center}.benefits{grid-template-columns:repeat(2,1fr);row-gap:15px}.benefits div:nth-child(2){border:0}}
-@media(max-width:520px){.nav{height:62px}.brand{font-size:17px;gap:7px}.brandmark{width:32px;height:32px;font-size:13px}.navlinks{display:none}.cartbtn{padding:10px 12px;font-size:12px}.hero h1{font-size:43px}.hero p{font-size:17px}.hero-art{height:260px}.trust div{font-size:11px;padding:12px 6px}.trust b{font-size:13px}.sectionhead h2{font-size:26px}.product{grid-template-columns:42% 58%;min-height:225px}.bookart{min-height:225px;padding:8px}.bookcover{width:112px;min-height:175px;padding:9px}.bookcover strong{font-size:15px}.bookcover .ai{font-size:30px}.pbody{padding:13px 11px}.pbody h3{font-size:17px}.pbody p{font-size:11px}.price{font-size:22px}.smallbtn{font-size:10px;padding:9px 8px}.featured-label{font-size:8px;padding:5px 7px}.banner{display:block;text-align:center;padding:22px}.banner .primary{display:inline-block;margin-top:15px}.supportlinks a{flex:1 1 100%}.copyright{display:block;line-height:2}}
+:root{
+ --bg:#09090f;
+ --card:#151521;
+ --gold:#f1c879;
+ --purple:#a77aff;
+ --muted:#aaa7b8;
+ --line:#353147;
+}
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:radial-gradient(ellipse at top,#292044,transparent 45%),var(--bg);
+ color:white;
+ font-family:Arial,sans-serif;
+}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font:inherit}
+.wrap{width:min(1100px,92%);margin:auto}
+
+header{
+ position:sticky;top:0;z-index:10;
+ background:#09090fee;
+ border-bottom:1px solid var(--line);
+}
+.nav{
+ height:70px;display:flex;
+ align-items:center;justify-content:space-between;
+}
+.brand{font-size:21px;font-weight:900}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:22px;font-size:14px;color:#ddd}
+.btn{
+ border:0;border-radius:12px;padding:13px 18px;
+ font-weight:900;
+ background:linear-gradient(120deg,#f1c879,#b18aff);
+ color:#17121f;
+}
+.cartbtn{
+ background:#252337;color:white;
+ border:1px solid #504969;
+ padding:12px 16px;border-radius:12px;
+}
+.hero{
+ padding:75px 0;
+ display:grid;grid-template-columns:1fr 1fr;
+ gap:30px;align-items:center;
+}
+.eyebrow{
+ color:var(--gold);font-size:12px;
+ letter-spacing:2px;font-weight:bold;
+}
+.hero h1{
+ font-size:clamp(45px,7vw,75px);
+ line-height:1;margin:18px 0;
+}
+.hero h1 span{color:var(--gold)}
+.hero p{
+ color:#c4c0d0;font-size:18px;
+ line-height:1.7;
+}
+.hero-art{
+ min-height:320px;border:1px solid #51456b;
+ border-radius:25px;
+ display:grid;place-items:center;
+ background:linear-gradient(145deg,#29213e,#11111b);
+}
+.hero-art strong{
+ font-size:130px;color:transparent;
+ -webkit-text-stroke:2px var(--gold);
+}
+.trust{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:12px;margin-bottom:55px;
+}
+.trust div{
+ padding:18px;background:var(--card);
+ border:1px solid var(--line);
+ border-radius:14px;color:var(--muted);
+}
+.trust b{display:block;color:white;margin-bottom:6px}
+.section{padding:35px 0 65px}
+.section h2{font-size:34px}
+.products{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:20px;
+}
+.product{
+ overflow:hidden;border:1px solid #49405e;
+ border-radius:20px;background:var(--card);
+}
+.product-art{
+ height:210px;display:grid;place-items:center;
+ background:radial-gradient(circle,#493b69,#171520);
+}
+.product-art.skill{
+ background:radial-gradient(circle,#345d5b,#101922);
+}
+.art-card{
+ width:145px;height:170px;border-radius:12px;
+ border:1px solid var(--gold);
+ background:linear-gradient(145deg,#302443,#11111b);
+ display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+ text-align:center;
+ box-shadow:10px 15px 30px #0008;
+}
+.art-card strong{font-size:19px}
+.art-card small{color:var(--gold);margin-top:10px}
+.art-icon{font-size:45px;margin-bottom:10px}
+.skill .art-card{border-color:#82e6dc}
+.skill .art-card small{color:#82e6dc}
+.pbody{padding:22px}
+.tag{
+ color:var(--gold);font-size:11px;
+ letter-spacing:2px;font-weight:bold;
+}
+.skill .tag{color:#82e6dc}
+.pbody h3{font-size:22px}
+.pbody p{
+ color:var(--muted);font-size:14px;
+ line-height:1.7;min-height:70px;
+}
+.features{display:flex;gap:7px;flex-wrap:wrap}
+.features span{
+ background:#28263a;padding:7px 10px;
+ border-radius:20px;font-size:11px;
+ color:#ddd;
+}
+.pricebar{
+ display:flex;align-items:center;
+ justify-content:space-between;
+ border-top:1px solid var(--line);
+ margin-top:18px;padding-top:17px;
+}
+.price{font-size:29px;font-weight:900;color:var(--gold)}
+.skill .price{color:#82e6dc}
+.about-grid{
+ display:grid;grid-template-columns:1fr 1fr;gap:15px;
+}
+.about-card{
+ padding:24px;background:var(--card);
+ border:1px solid var(--line);border-radius:18px;
+}
+.about-card p{color:var(--muted);line-height:1.7}
+.support{
+ margin:30px 0 60px;padding:28px;
+ border:1px solid #51466a;border-radius:20px;
+ background:#191725;
+}
+.support a{display:inline-block;margin:8px 10px 0 0}
+footer{
+ padding:25px 0;border-top:1px solid var(--line);
+ color:var(--muted);font-size:13px;
+}
+.overlay,.modal{
+ display:none;position:fixed;inset:0;
+ background:#000c;z-index:30;
+}
+.overlay.show{display:flex;justify-content:flex-end}
+.drawer{
+ width:min(420px,100%);height:100%;
+ overflow:auto;background:#151520;padding:22px;
+}
+.drawer-head{
+ display:flex;justify-content:space-between;
+ align-items:center;
+}
+.close{
+ background:none;border:0;color:white;font-size:28px;
+}
+.cart-item{
+ padding:14px 0;border-bottom:1px solid var(--line);
+ display:flex;justify-content:space-between;gap:10px;
+}
+.total{
+ display:flex;justify-content:space-between;
+ font-size:21px;font-weight:bold;margin:22px 0;
+}
+.checkout{width:100%}
+.modal.show{display:grid;place-items:center;padding:12px}
+.modal-box{
+ width:min(470px,100%);max-height:94vh;
+ overflow:auto;padding:22px;
+ border:1px solid #62527d;border-radius:20px;
+ background:#171722;
+}
+.modal-box input{
+ width:100%;padding:13px;margin:8px 0;
+ background:#0c0c13;color:white;
+ border:1px solid #454158;border-radius:10px;
+}
+.amount{font-size:30px;color:var(--gold);font-weight:bold}
+.upi-id{padding:13px;background:#29263b;border-radius:10px;margin:12px 0}
+.modal-actions{display:grid;gap:10px}
+.modal-actions button,.modal-actions a{
+ display:block;width:100%;padding:13px;
+ border:0;border-radius:10px;text-align:center;
+ font-weight:bold;background:linear-gradient(120deg,#f1c879,#b18aff);
+ color:#17121f;
+}
+.modal-actions .alt{background:#29263b;color:white}
+.notice{font-size:12px;color:var(--muted);line-height:1.6}
+
+@media(max-width:750px){
+ nav{display:none}
+ .hero{grid-template-columns:1fr;padding:50px 0}
+ .trust{grid-template-columns:1fr}
+ .products,.about-grid{grid-template-columns:1fr}
+ .hero-art{min-height:240px}
+}
 </style>
 </head>
+
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#home"><span class="brandmark">N</span><span style="color:#fff">Naman <span>Studios</span></span></a>
-<nav class="navlinks"><a href="#home">⌂ Home</a><a href="#products">◇ Products</a><a href="#about">★ About</a><a href="#feedback">♡ Feedback</a><a href="#support">♧ Support</a></nav>
-<button class="cartbtn" type="button" data-action="cart-open">🛒 Cart (<span id="cartCount">0</span>)</button>
-</div></header>
+<header>
+<div class="wrap nav">
+ <a class="brand" href="#home">NAMAN <span>STUDIOS</span></a>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#products">Products</a>
+  <a href="#about">About</a>
+  <a href="#support">Support</a>
+ </nav>
+ <button class="cartbtn" data-action="cart-open">
+  🛒 Cart (<span id="cartCount">0</span>)
+ </button>
+</div>
+</header>
+
 <main class="wrap">
+
 <section class="hero" id="home">
-<div>
-<div class="eyebrow">👑 Premium Digital Products</div>
-<h1>Naman <span class="gradient">Studios</span></h1>
-<p>Premium AI Tools, E-Books &amp; More<br>for Creators, Editors &amp; Dreamers.</p>
-<div class="hero-note">━━━━　Create&nbsp; • &nbsp;Learn&nbsp; • &nbsp;Grow　━━━━</div>
-<div class="actions"><a class="primary" href="#products">🛒 Explore Products →</a></div>
-<div class="hero-note">✦ SECURE PAYMENT　 ✦ INSTANT SUPPORT　 ✦ PREMIUM QUALITY</div>
-</div>
-<div class="hero-art"><img src="naman-lion.png" alt="Naman Studios golden lion mascot"></div>
+ <div>
+  <div class="eyebrow">PREMIUM DIGITAL STORE</div>
+  <h1>Create Beyond <span>Limits.</span></h1>
+  <p>
+   Premium AI resources, digital guides and creator-focused
+   products. Learn smarter, create better and grow with
+   Naman Studios.
+  </p>
+  <a class="btn" href="#products">Explore Products →</a>
+ </div>
+ <div class="hero-art">
+  <div style="text-align:center">
+   <strong>N</strong>
+   <div class="eyebrow">NAMAN STUDIOS</div>
+  </div>
+ </div>
 </section>
+
 <div class="trust">
-<div><b>🛡 Secure Payment</b>Safe UPI checkout</div><div><b>⚡ Quick Support</b>Easy order assistance</div><div><b>♧ Creator Friendly</b>Made for creators</div><div><b>💎 Premium Quality</b>Useful digital resources</div>
+ <div><b>✦ Premium Resources</b>Useful digital products for creators.</div>
+ <div><b>✓ Manual Verification</b>Every payment is checked manually.</div>
+ <div><b>♧ Customer Support</b>Order assistance when you need it.</div>
 </div>
+
 <section class="section" id="products">
-<div class="sectionhead"><div class="eyebrow">THE MARKETPLACE</div><h2>Our Featured Product</h2><p>Your creator growth guide in one place</p></div>
-<div class="products" id="productsGrid">
-<article class="product">
-<div class="bookart"><img class="book-photo" src="youtube-algorithm-hack-cover.png" alt="Naman Studios YouTube Algorithm Hack premium cover"></div>
-<div class="pbody"><div class="featured-label">✦ BONUS MASTERCLASS INCLUDED</div><div class="tag">CREATOR GROWTH GUIDE</div><h3>YouTube Algorithm Hack</h3><p>Creator growth guide + Sheru AI Animal-Man Shorts Masterclass. Includes colourful character prompts, ChatGPT story workflow, Google Flow video steps, editing and Instagram Reels tips.</p><div class="pricebar"><span class="price">₹99</span><button class="smallbtn" type="button" data-action="add-to-cart" data-product="youtube">🛒 Buy Now →</button></div></div>
-</article>
-</div>
-<div class="benefits"><div><b>🛡</b>100% Secure<br>Checkout</div><div><b>⚡</b>Quick Support</div><div><b>✪</b>Made for<br>Creators</div><div><b>♢</b>Premium<br>Quality</div></div>
+ <div class="eyebrow">THE MARKETPLACE</div>
+ <h2>Featured Products</h2>
+
+ <div class="products">
+
+  <article class="product">
+   <div class="product-art">
+    <div class="art-card">
+     <div class="art-icon">▶️</div>
+     <strong>YOUTUBE<br>GROWTH</strong>
+     <small>NAMAN STUDIOS</small>
+    </div>
+   </div>
+   <div class="pbody">
+    <div class="tag">CREATOR GROWTH GUIDE</div>
+    <h3>YouTube Algorithm Hack + Sheru AI Shorts Masterclass</h3>
+    <p>
+     Creator growth guide with Sheru AI Animal-Man Shorts
+     resources, character prompts, story workflow and
+     video creation tips.
+    </p>
+    <div class="features">
+     <span>Creator Guide</span>
+     <span>AI Shorts</span>
+     <span>Prompts</span>
+    </div>
+    <div class="pricebar">
+     <span class="price">₹99</span>
+     <button class="btn" data-action="add-to-cart" data-product="youtube">
+      Buy Now →
+     </button>
+    </div>
+   </div>
+  </article>
+
+  <article class="product">
+   <div class="product-art skill">
+    <div class="art-card">
+     <div class="art-icon">✧</div>
+     <strong>AI SKILL<br>FILES</strong>
+     <small>NAMAN STUDIOS</small>
+    </div>
+   </div>
+   <div class="pbody">
+    <div class="tag">PREMIUM AI RESOURCES</div>
+    <h3>Skill Files</h3>
+    <p>
+     Unlock the power of AI with professionally crafted
+     skill files, ready-to-use prompts, smart workflows
+     and practical resources to help you create smarter.
+    </p>
+    <div class="features">
+     <span>AI Skill Files</span>
+     <span>Ready-to-use Prompts</span>
+     <span>Smart Workflows</span>
+    </div>
+    <div class="pricebar">
+     <span class="price">₹299</span>
+     <button class="btn" data-action="add-to-cart" data-product="skillfiles">
+      Buy Now →
+     </button>
+    </div>
+   </div>
+  </article>
+
+ </div>
 </section>
-<section class="feedback-section" id="feedback"><div class="eyebrow">CREATOR COMMUNITY</div><h2>💜 Customer Feedback</h2><p>Neeche diye gaye feedback examples sirf design preview ke liye hain, real customer reviews nahi. Asli customer feedback milne par unki permission se update karein.</p><div class="feedback-grid"><article class="feedback-card"><div class="symbol">★★★★★</div><b>Rahul <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Jaipur, Rajasthan</small></b><span>“Thanks bhai! Bahut acchi PDF hai, kaafi kuch seekhne ko mila ❤️”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Aman <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Mumbai, Maharashtra</small></b><span>“Bhai content ekdum premium hai. ₹49 mein bahut acchi value!”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Vikas <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Delhi, India</small></b><span>“Mujhe prompts bahut useful lage. Great work Naman Studios 🔥”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Priya <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Lucknow, Uttar Pradesh</small></b><span>“PDF ka design aur explanation dono bahut acche hain.”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Rohit <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Bengaluru, Karnataka</small></b><span>“Thanks bhai, AI video banana ab pehle se easy lag raha hai.”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Ankit <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Hyderabad, Telangana</small></b><span>“Bahut hi useful guide hai. Beginners ke liye perfect!”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Sahil <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Kolkata, West Bengal</small></b><span>“Bhai aisi aur PDFs launch karo. Content mast hai ❤️”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Deepak <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Pune, Maharashtra</small></b><span>“Payment process simple tha aur guide bhi acchi hai.”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Karan <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Ahmedabad, Gujarat</small></b><span>“YouTube wali guide se mujhe naye ideas mile. Thank you!”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Mohit <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Chennai, Tamil Nadu</small></b><span>“Ekdam easy language mein samjhaya hai. Loved it!”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Neha <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Bhopal, Madhya Pradesh</small></b><span>“Very helpful PDF. Presentation bhi premium hai.”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Arjun <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Patna, Bihar</small></b><span>“Bhai paisa vasool content hai. Keep growing! 🚀”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Ravi <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Chandigarh, India</small></b><span>“AI prompts ka collection kaafi interesting hai.”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Yash <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Indore, Madhya Pradesh</small></b><span>“Naman Studios ka work genuinely impressive hai.”</span></article><article class="feedback-card"><div class="symbol">★★★★★</div><b>Varun <small style="display:inline;color:#d7a6ff;font-weight:600">· Illustrative · Kochi, Kerala</small></b><span>“Thanks bhai! Aage bhi aise useful digital products lana.”</span></article></div><div class="feedback-actions"><a href="mailto:studionaman229@gmail.com?subject=Naman%20Studios%20Product%20Feedback">✉ Send Feedback by Email</a><a href="https://t.me/NamanStudioSupport" target="_blank" rel="noopener">➤ Share on Telegram</a></div></section>
-<section id="about"><div class="banner"><div><h2>Built for creators, learners &amp; dreamers.</h2><p>Naman Studios brings premium digital resources together in one simple place.<br>Dream Bigger. Create Better.</p></div><a class="primary" href="#products">Explore Product →</a></div></section>
-<section class="support" id="support"><div><h2>🎧 Need Help? We're Here!</h2><p>Questions about payment, orders or your digital products?<br>Contact our support team or follow us on Instagram.</p></div><div class="supportlinks"><a href="mailto:studionaman229@gmail.com">✉ Email Support<br>studionaman229@gmail.com</a><a href="https://t.me/NamanStudioSupport" target="_blank" rel="noopener">➤ Chat on Telegram<br>@NamanStudioSupport</a><a href="https://instagram.com/namanstudioproduct" target="_blank" rel="noopener">◎ Follow on Instagram<br>@namanstudioproduct</a></div></section>
+
+<section class="section" id="about">
+ <div class="eyebrow">OUR PURPOSE</div>
+ <h2>About Naman Studios</h2>
+ <div class="about-grid">
+  <article class="about-card">
+   <h3>Resources for creators.</h3>
+   <p>
+    Naman Studios brings together digital guides,
+    AI resources and creator-focused workflows
+    in one simple place.
+   </p>
+  </article>
+  <article class="about-card">
+   <h3>Verified delivery.</h3>
+   <p>
+    Your payment is checked manually. Your digital
+    file is sent by our team only after payment
+    confirmation.
+   </p>
+  </article>
+ </div>
+</section>
+
+<section class="support" id="support">
+ <h2>Need Help With Your Order?</h2>
+ <p>Contact Naman Studios for payment or product support.</p>
+ <a class="btn" href="mailto:studionaman229@gmail.com">Email Support</a>
+ <a class="btn" href="https://t.me/NamanStudioSupport">Telegram Support</a>
+ <a class="btn" href="https://instagram.com/namanstudioproduct">Instagram</a>
+</section>
+
 </main>
-<footer><div class="wrap"><div class="foot"><div><div class="footbrand">◈ Naman <span>Studios</span></div>Dream Bigger. Create Better.</div><div class="footlinks"><a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><a href="#feedback">Feedback</a><a href="#support">Support</a><a href="#privacy">Privacy Policy</a></div></div><div class="copyright"><span>© <span id="year"></span> Naman Studios. All Rights Reserved.</span><span>Built with ♥ for Creators</span></div></div></footer>
-<div class="overlay" id="cartOverlay"><aside class="drawer"><div class="drawerhead"><h2>Your Cart</h2><button class="close" type="button" data-action="cart-close">×</button></div><div id="cartItemsContainer"><p class="muted">Your cart is empty.</p></div><div class="total"><span>Total</span><span>₹<span id="cartGrandTotal">0</span></span></div><button class="primary checkout" type="button" data-action="checkout">Continue to Checkout</button><p class="notice">Digital product. Payment proof is checked manually before delivery.</p></aside></div>
-<div class="modal" id="checkoutModal"><div class="modalbox">
-<div class="drawerhead"><h2>Naman Studios Checkout</h2><button class="close" type="button" data-action="checkout-close">×</button></div>
-<div style="text-align:center"><h2 id="checkoutProductName">YouTube Algorithm Hack + Sheru AI Shorts Masterclass</h2><div class="payamount" id="checkoutAmount">₹99</div><p class="notice" id="checkoutDescription">YouTube growth guide + Hinglish Sheru AI Shorts Masterclass bonus PDF</p>
-<div class="qrwrap"><img src="Naman-Studios-Clean-UPI-QR.png" alt="Scan to pay using UPI"></div>
-<div class="scanlabel">SCAN &amp; PAY</div>
-<p><b>UPI ID:</b> harshbhadauriya@fam</p>
-<div class="modal-actions"><a class="upi" id="upiPayLink" href="upi://pay?pa=harshbhadauriya%40fam&amp;pn=Naman%20Studios&amp;am=49&amp;cu=INR">Pay ₹49 Using UPI App</a><button type="button" data-action="copy-upi">Copy UPI ID</button></div>
-</div><hr style="border-color:#55316b;margin:20px 0"><h3>Submit Payment Proof</h3><p id="orderIdDisplay" class="notice">Your Order ID will appear here.</p>
-<input id="buyerName" placeholder="Full Name" autocomplete="name"><input id="buyerEmail" type="email" placeholder="Your Email" autocomplete="email"><input id="paymentUTR" placeholder="UTR / Transaction ID">
-<div class="modal-actions"><button type="button" data-action="send-proof" data-method="email">✉ Send via Email</button><button class="telegram" type="button" data-action="send-proof" data-method="telegram">➤ Send via Telegram</button></div>
-<p class="notice">Payment is subject to manual verification. Please keep your transaction ID ready. Digital product delivery is shared after payment confirmation.</p>
-</div></div>
+
+<footer>
+<div class="wrap">
+ © <span id="year"></span> Naman Studios. All Rights Reserved.
+ <br>Dream Bigger. Create Better.
+</div>
+</footer>
+
+<div class="overlay" id="cartOverlay">
+ <aside class="drawer">
+  <div class="drawer-head">
+   <h2>Your Cart</h2>
+   <button class="close" data-action="cart-close">×</button>
+  </div>
+  <div id="cartItemsContainer">
+   <p>Your cart is empty.</p>
+  </div>
+  <div class="total">
+   <span>Total</span>
+   <span>₹<span id="cartGrandTotal">0</span></span>
+  </div>
+  <button class="btn checkout" data-action="checkout">
+   Continue to Checkout
+  </button>
+  <p class="notice">Files are delivered manually after payment verification.</p>
+ </aside>
+</div>
+
+<div class="modal" id="checkoutModal">
+ <div class="modal-box">
+  <div class="drawer-head">
+   <h2>Secure Checkout</h2>
+   <button class="close" data-action="checkout-close">×</button>
+  </div>
+
+  <div id="checkoutProductName"></div>
+  <div class="amount" id="checkoutAmount">₹0</div>
+
+  <p class="notice">
+   Pay the exact amount using your UPI app.
+   Then submit your transaction reference for verification.
+  </p>
+
+  <div class="upi-id">
+   <b>UPI ID:</b> harshbhadauriya@fam
+  </div>
+
+  <div class="modal-actions">
+   <a id="upiPayLink" href="#">Pay Using UPI App</a>
+   <button class="alt" data-action="copy-upi">Copy UPI ID</button>
+  </div>
+
+  <hr style="border-color:#353147;margin:20px 0">
+
+  <h3>Submit Payment Details</h3>
+  <p id="orderIdDisplay" class="notice"></p>
+
+  <input id="buyerName" placeholder="Full Name">
+  <input id="buyerEmail" type="email" placeholder="Email Address">
+  <input id="paymentUTR" placeholder="UTR / Transaction ID">
+
+  <div class="modal-actions">
+   <button data-action="send-proof" data-method="email">
+    Send Payment Details by Email
+   </button>
+   <button class="alt" data-action="send-proof" data-method="telegram">
+    Send via Telegram
+   </button>
+  </div>
+
+  <p class="notice">
+   Submitting payment details does not confirm payment.
+   Our team will verify the transaction manually and send
+   your file after confirmation. No automatic download.
+  </p>
+ </div>
+</div>
+
 <script>
-(function () {
-  'use strict';
-  const $ = (id) => document.getElementById(id);
-  let cartItems = [];
-  let checkoutItems = [];
-  let orderID = '';
-  const products = {
-    youtube: { name: 'YouTube Algorithm Hack + Sheru AI Shorts Masterclass', price: 99, description: 'YouTube growth guide + Hinglish Sheru AI Shorts Masterclass bonus PDF' }
-  };
-  function total() { return cartItems.reduce((sum, item) => sum + item.price * item.quantity, 0); }
-  function openCart() { $('cartOverlay').classList.add('show'); }
-  function closeCart() { $('cartOverlay').classList.remove('show'); }
-  function renderCart() {
-    $('cartCount').textContent = String(cartItems.reduce((sum, item) => sum + item.quantity, 0));
-    $('cartItemsContainer').innerHTML = cartItems.length ? cartItems.map((item, i) =>
-      `<div class="cartitem"><div><b>${item.name}</b><div class="muted">₹${item.price} × ${item.quantity}</div><button type="button" data-action="remove-item" data-index="${i}" style="margin-top:7px;background:none;border:0;color:#e7bd63;cursor:pointer">Remove</button></div><b>₹${item.price * item.quantity}</b></div>`
-    ).join('') : '<p class="muted">Your cart is empty.</p>';
-    $('cartGrandTotal').textContent = String(total());
-  }
-  function addToCart(id) {
-    const p = products[id];
-    if (!p) { alert('Product not found. Please refresh the page.'); return; }
-    const found = cartItems.find(item => item.id === id);
-    if (found) found.quantity += 1;
-    else cartItems.push({ id, name: p.name, price: p.price, description: p.description, quantity: 1 });
-    renderCart(); openCart();
-  }
-  function checkout() {
-    if (!cartItems.length) { alert('Your cart is empty. Please add a product first.'); return; }
-    checkoutItems = cartItems.map(item => ({...item}));
-    const amount = checkoutItems.reduce((sum, item) => sum + item.price * item.quantity, 0);
-    $('checkoutProductName').textContent = checkoutItems.map(item => `${item.name} × ${item.quantity}`).join(' + ');
-    $('checkoutAmount').textContent = '₹' + amount;
-    $('checkoutDescription').textContent = checkoutItems.map(item => item.description).join(' | ');
-    orderID = 'NS' + Date.now().toString().slice(-9);
-    $('orderIdDisplay').textContent = 'Order ID: ' + orderID;
-    $('upiPayLink').href = 'upi://pay?pa=harshbhadauriya%40fam&pn=Naman%20Studios&am=' + amount + '&cu=INR&tn=' + encodeURIComponent(orderID);
-    $('upiPayLink').textContent = 'Pay ₹' + amount + ' Using UPI App';
-    closeCart(); $('checkoutModal').classList.add('show');
-  }
-  function sendProof(method) {
-    if (!checkoutItems.length) return;
-    const name = $('buyerName').value.trim(), email = $('buyerEmail').value.trim(), utr = $('paymentUTR').value.trim();
-    if (!name || !email || !utr) { alert('Please enter your name, email and UTR / Transaction ID.'); return; }
-    const amount = checkoutItems.reduce((sum, item) => sum + item.price * item.quantity, 0);
-    const lines = checkoutItems.map(item => `${item.name} × ${item.quantity} — ₹${item.price * item.quantity}`).join(String.fromCharCode(10));
-    const body = `Naman Studios Order
-Order ID: ${orderID}
-Name: ${name}
-Customer Email: ${email}
-Products:
-${lines}
-Total Paid: ₹${amount}
-UTR / Transaction ID: ${utr}`;
-    if (method === 'email') location.href = 'mailto:studionaman229@gmail.com?subject=' + encodeURIComponent('Payment Proof - ' + orderID) + '&body=' + encodeURIComponent(body);
-    else { window.open('https://t.me/NamanStudioSupport', '_blank'); alert('Telegram support opened. Please send your Order ID, payment details and transaction proof there.'); }
-  }
-  document.addEventListener('click', function (event) {
-    const button = event.target.closest('[data-action]');
-    if (!button) return;
-    const action = button.dataset.action;
-    if (action === 'cart-open') { event.preventDefault(); openCart(); }
-    else if (action === 'cart-close') { event.preventDefault(); closeCart(); }
-    else if (action === 'add-to-cart') { event.preventDefault(); addToCart(button.dataset.product); }
-    else if (action === 'remove-item') { event.preventDefault(); const i = Number(button.dataset.index); if (Number.isInteger(i) && i >= 0 && i < cartItems.length) cartItems.splice(i, 1); renderCart(); }
-    else if (action === 'checkout') { event.preventDefault(); checkout(); }
-    else if (action === 'checkout-close') { event.preventDefault(); $('checkoutModal').classList.remove('show'); }
-    else if (action === 'copy-upi') { event.preventDefault(); if (navigator.clipboard?.writeText) navigator.clipboard.writeText('harshbhadauriya@fam').then(() => alert('UPI ID copied!')).catch(() => alert('UPI ID: harshbhadauriya@fam')); else alert('UPI ID: harshbhadauriya@fam'); }
-    else if (action === 'send-proof') { event.preventDefault(); sendProof(button.dataset.method); }
-  }, true);
-  $('cartOverlay').addEventListener('click', e => { if (e.target === $('cartOverlay')) closeCart(); });
-  $('checkoutModal').addEventListener('click', e => { if (e.target === $('checkoutModal')) $('checkoutModal').classList.remove('show'); });
-  $('year').textContent = new Date().getFullYear();
+(function(){
+'use strict';
+
+const $=id=>document.getElementById(id);
+const UPI='harshbhadauriya@fam';
+
+let cartItems=[];
+let checkoutItems=[];
+let orderID='';
+
+const products={
+ youtube:{
+  name:'YouTube Algorithm Hack + Sheru AI Shorts Masterclass',
+  price:99,
+  description:'YouTube creator growth guide and Sheru AI Shorts resources.'
+ },
+ skillfiles:{
+  name:'Skill Files',
+  price:299,
+  description:'Premium AI skill files, prompts and smart workflows.'
+ }
+};
+
+function total(){
+ return cartItems.reduce((s,x)=>s+x.price*x.quantity,0);
+}
+
+function renderCart(){
+ $('cartCount').textContent=cartItems.reduce((s,x)=>s+x.quantity,0);
+
+ $('cartItemsContainer').innerHTML=cartItems.length
+ ?cartItems.map((x,i)=>`
+  <div class="cart-item">
+   <div>
+    <b>${x.name}</b>
+    <div>₹${x.price} × ${x.quantity}</div>
+    <button data-action="remove-item" data-index="${i}">
+     Remove
+    </button>
+   </div>
+   <b>₹${x.price*x.quantity}</b>
+  </div>
+ `).join('')
+ :'<p>Your cart is empty.</p>';
+
+ $('cartGrandTotal').textContent=total();
+}
+
+function addToCart(id){
+ const p=products[id];
+ if(!p)return;
+
+ const found=cartItems.find(x=>x.id===id);
+
+ if(found)found.quantity++;
+ else cartItems.push({
+  id,
+  name:p.name,
+  price:p.price,
+  description:p.description,
+  quantity:1
+ });
+
+ renderCart();
+ $('cartOverlay').classList.add('show');
+}
+
+function checkout(){
+ if(!cartItems.length){
+  alert('Your cart is empty.');
+  return;
+ }
+
+ checkoutItems=cartItems.map(x=>({...x}));
+
+ const amount=checkoutItems.reduce(
+  (s,x)=>s+x.price*x.quantity,0
+ );
+
+ $('checkoutProductName').innerHTML=
+ checkoutItems.map(x=>
+  '<p>'+x.name+' × '+x.quantity+
+  ' — ₹'+x.price*x.quantity+'</p>'
+ ).join('');
+
+ $('checkoutAmount').textContent='₹'+amount;
+
+ orderID='NS'+Date.now().toString().slice(-9);
+
+ $('orderIdDisplay').textContent='Order ID: '+orderID;
+
+ $('upiPayLink').href=
+ 'upi://pay?pa='+encodeURIComponent(UPI)+
+ '&pn=Naman%20Studios&am='+amount+
+ '&cu=INR&tn='+encodeURIComponent(orderID);
+
+ $('upiPayLink').textContent='Pay ₹'+amount+' Using UPI App';
+
+ $('cartOverlay').classList.remove('show');
+ $('checkoutModal').classList.add('show');
+}
+
+function sendProof(method){
+ if(!checkoutItems.length)return;
+
+ const name=$('buyerName').value.trim();
+ const email=$('buyerEmail').value.trim();
+ const utr=$('paymentUTR').value.trim();
+
+ if(!name||!email||!utr){
+  alert('Please enter your name, email and UTR.');
+  return;
+ }
+
+ const amount=checkoutItems.reduce(
+  (s,x)=>s+x.price*x.quantity,0
+ );
+
+ const list=checkoutItems.map(x=>
+  x.name+' × '+x.quantity+' — ₹'+x.price*x.quantity
+ ).join('\n');
+
+ const body=
+ 'Naman Studios Order\n'+
+ 'Order ID: '+orderID+'\n'+
+ 'Name: '+name+'\n'+
+ 'Email: '+email+'\n'+
+ 'Products:\n'+list+'\n'+
+ 'Total: ₹'+amount+'\n'+
+ 'UPI ID: '+UPI+'\n'+
+ 'UTR: '+utr;
+
+ if(method==='email'){
+  location.href=
+  'mailto:studionaman229@gmail.com?subject='+
+  encodeURIComponent('Payment Proof - '+orderID)+
+  '&body='+encodeURIComponent(body);
+ }else{
+  window.open('https://t.me/NamanStudioSupport','_blank');
+  alert('Telegram support opened. Please send your order details and UTR there.');
+ }
+}
+
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-action]');
+ if(!b)return;
+
+ const a=b.dataset.action;
+
+ if(a==='cart-open')$('cartOverlay').classList.add('show');
+ if(a==='cart-close')$('cartOverlay').classList.remove('show');
+ if(a==='add-to-cart')addToCart(b.dataset.product);
+
+ if(a==='remove-item'){
+  const i=Number(b.dataset.index);
+  if(i>=0&&i<cartItems.length)cartItems.splice(i,1);
   renderCart();
+ }
+
+ if(a==='checkout')checkout();
+
+ if(a==='checkout-close')
+  $('checkoutModal').classList.remove('show');
+
+ if(a==='copy-upi'){
+  if(navigator.clipboard){
+   navigator.clipboard.writeText(UPI)
+   .then(()=>alert('UPI ID copied.'));
+  }else{
+   alert('UPI ID: '+UPI);
+  }
+ }
+
+ if(a==='send-proof')sendProof(b.dataset.method);
+});
+
+$('cartOverlay').addEventListener('click',e=>{
+ if(e.target===$('cartOverlay'))
+ $('cartOverlay').classList.remove('show');
+});
+
+$('checkoutModal').addEventListener('click',e=>{
+ if(e.target===$('checkoutModal'))
+ $('checkoutModal').classList.remove('show');
+});
+
+$('year').textContent=new Date().getFullYear();
+renderCart();
+
 })();
 </script>
 </body>
